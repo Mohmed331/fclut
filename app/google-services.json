@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "854115042433",
+    "project_id": "hamoos1",
+    "storage_bucket": "hamoos1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:854115042433:android:d849c6e6d6c3add1b9b980",
+        "android_client_info": {
+          "package_name": "com.example.myapplication911"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUBgoquanmuvJcNcrFmqSU_JpZBoUQSoI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
